@@ -1,0 +1,14 @@
+[
+  { "id": "L-001", "name": "Alice Johnson", "company": "Acme Corp", "email": "alice@acme.com", "source": "Website", "score": 92, "status": "New" },
+  { "id": "L-002", "name": "Bob Smith", "company": "Beta LLC", "email": "bob@beta.io", "source": "Referral", "score": 80, "status": "Contacted" },
+  { "id": "L-003", "name": "Carol Lee", "company": "Gamma Inc", "email": "carol@gamma.co", "source": "Event", "score": 70, "status": "Qualified" },
+  { "id": "L-004", "name": "Diego Martins", "company": "Delta Systems", "email": "diego.martins@delta.com", "source": "Website", "score": 68, "status": "Unqualified" },
+  { "id": "L-005", "name": "Elena Costa", "company": "Epsilon Tech", "email": "elena.costa@epsilon.io", "source": "Referral", "score": 75, "status": "New" },
+  { "id": "L-006", "name": "Felipe Santos", "company": "Zeta Logistics", "email": "felipe.santos@zeta.com", "source": "Event", "score": 82, "status": "Contacted" },
+  { "id": "L-007", "name": "Gabriela Lima", "company": "Eta Health", "email": "gabriela.lima@etahealth.org", "source": "Outbound", "score": 59, "status": "Qualified" },
+  { "id": "L-008", "name": "Henrique Alves", "company": "Theta Finance", "email": "henrique.alves@theta.co", "source": "Website", "score": 71, "status": "Archived" },
+  { "id": "L-009", "name": "Isabela Rocha", "company": "Iota Retail", "email": "isabela.rocha@iota.com", "source": "Referral", "score": 66, "status": "New" },
+  { "id": "L-010", "name": "Joao Pereira", "company": "Kappa Media", "email": "joao.pereira@kappa.io", "source": "Website", "score": 77, "status": "Contacted" }
+]
+
+
